@@ -1,11 +1,33 @@
 # Markdown Printer
 
+Save web pages as Markdown files with preserved formatting. Perfect for documentation, articles, and note-taking
+
+[![Chrome Web Store Version](https://img.shields.io/chrome-web-store/v/pfplfifdaaaalkefgnknfgoiabegcbmf?logo=googlechrome&logoColor=white&label=Chrome&style=for-the-badge)](https://chromewebstore.google.com/detail/markdown-printer/pfplfifdaaaalkefgnknfgoiabegcbmf) [![Mozilla Add-on Version](https://img.shields.io/amo/v/markdown-printer?logo=firefox&logoColor=white&label=Firefox&style=for-the-badge)](https://addons.mozilla.org/en-US/firefox/addon/markdown-printer/)
+
+## Table of contents
+
+- [✨ Features](#features)
+- [🎯 Installation](#installation)
+- [Chrome](#chrome)
+- [Edge](#edge)
+- [Firefox](#firefox)
+- [Manual Installation (For Development)](#manual-installation-for-development)
+- [📖 Usage](#usage)
+- [Method 1: Right-Click Menu](#method-1-right-click-menu)
+- [Method 2: Extension Icon](#method-2-extension-icon)
+- [📂 Output Format](#output-format)
+- [🔧 Pro Version](#pro-version)
+- [🆚 Comparison](#comparison)
+- [🛠️ Technical Details](#technical-details)
+- [🤝 Contributing](#contributing)
+- [Development](#development)
+- [🔗 Links](#links)
+
+---
+
 Save web pages as Markdown files with preserved formatting. **Zero setup required** - just install and start saving!
 
 Perfect for documentation, articles, and note-taking.
-
-[![Chrome Web Store Version](https://img.shields.io/chrome-web-store/v/pfplfifdaaaalkefgnknfgoiabegcbmf?logo=googlechrome&logoColor=white&label=Chrome&style=for-the-badge)](https://chromewebstore.google.com/detail/markdown-printer/pfplfifdaaaalkefgnknfgoiabegcbmf)
-[![Mozilla Add-on Version](https://img.shields.io/amo/v/markdown-printer?logo=firefox&logoColor=white&label=Firefox&style=for-the-badge)](https://addons.mozilla.org/en-US/firefox/addon/markdown-printer/)
 
 ## ✨ Features
 
@@ -122,10 +144,6 @@ See [Pro Version README](extension-pro/README.md) for installation instructions.
 - **Browser Support:** Chrome, Edge, Firefox (121+)
 - **Cross-browser:** Separate builds for Chrome and Firefox due to Manifest V3 differences
 
-## 📝 License
-
-MIT License - see [LICENSE](LICENSE) file for details
-
 ## 🤝 Contributing
 
 Contributions welcome! Feel free to open issues or submit pull requests.
@@ -166,3 +184,11 @@ extension-firefox/       # Generated (gitignored)
 ---
 
 **Made with ❤️ by Lev Gelfenbuim**
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
